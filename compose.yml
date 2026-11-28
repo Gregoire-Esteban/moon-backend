@@ -1,6 +1,6 @@
 services:
   nginx:
-    image: nginx@sha256:e2355aa95529a7999dad94ddcb45a8768abf6fb0b204c93b1a3ffce477d7b893 # 1.30.6-alpine3.24-slim
+    image: nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3 # 1.30.6-alpine3.24-slim
     container_name: nginx
     restart: unless-stopped
     security_opt:
